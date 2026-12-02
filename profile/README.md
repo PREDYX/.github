@@ -8,7 +8,7 @@ Prediction markets on Bitcoin and Lightning. People trade Yes and No shares in s
 
 Run prediction markets on your own site, under your own brand. Your users trade on your pages and never create a Predyx login; Predyx runs the markets, order matching, ledger and settlement, and you keep your users and your trading fees. Bitcoin moves only on deposit and withdrawal; everything in between is a ledger entry you can reconcile at any time.
 
-| | |
+| Part | What it gives you |
 | --- | --- |
 | **Partner API** | `https://bridge.predyx.com/v1`: signed requests (Ed25519), IP allowlist, idempotent money moves, events by feed, webhook and live stream |
 | **SDK** | [`@predyxcom/partner-sdk`](https://www.npmjs.com/package/@predyxcom/partner-sdk): typed client, request signing, webhook verification, and a test mode that needs no account and no money · [source](https://github.com/PREDYX/predyx-partner-sdk) |
