@@ -14,10 +14,16 @@ The same engine is also infrastructure: with the **Predyx Partner Platform**, ot
 
 ## The Predyx app
 
-| | |
-| :---: | :---: |
-| <img src="assets/predyx-home.jpg" alt="Predyx home: create a market in minutes, featured markets"> | <img src="assets/predyx-market.jpg" alt="A Predyx market: live chart, Yes and No prices, trade ticket"> |
-| Create a market from a question, browse featured markets | Live chart, Yes / No prices and a trade ticket in sats |
+<table>
+<tr>
+<td width="50%"><img src="assets/predyx-home.jpg" alt="Predyx home: create a market in minutes, featured markets"></td>
+<td width="50%"><img src="assets/predyx-market.jpg" alt="A Predyx market: live chart, Yes and No prices, trade ticket"></td>
+</tr>
+<tr>
+<td align="center">Create a market from a question, browse featured markets</td>
+<td align="center">Live chart, Yes / No prices and a trade ticket in sats</td>
+</tr>
+</table>
 
 - **Markets in minutes:** binary Yes / No or several outcomes, with automatic prices (LMSR) or an order book.
 - **Bitcoin native:** every amount is in sats; deposits and withdrawals go over Lightning.
@@ -28,10 +34,16 @@ The same engine is also infrastructure: with the **Predyx Partner Platform**, ot
 
 Run prediction markets on your own site, under your own brand. Your users trade on your pages and never create a Predyx login. Predyx runs the markets, order matching, ledger and settlement; you keep your users and your trading fees. In short, you rent our prediction market infrastructure instead of building an exchange. Bitcoin moves only on deposit and withdrawal; everything in between is a ledger entry you can reconcile at any time.
 
-| | |
-| :---: | :---: |
-| <img src="assets/partners-site.jpg" alt="partners.predyx.com"> | <img src="assets/demo-markets.jpg" alt="A partner site built with the UI kit: market list"> |
-| [partners.predyx.com](https://partners.predyx.com): docs and the application | A partner site built with the UI kit (demo, test mode) |
+<table>
+<tr>
+<td width="50%"><img src="assets/partners-site.jpg" alt="partners.predyx.com"></td>
+<td width="50%"><img src="assets/demo-markets.jpg" alt="A partner site built with the UI kit: market list"></td>
+</tr>
+<tr>
+<td align="center"><a href="https://partners.predyx.com">partners.predyx.com</a>: docs and the application</td>
+<td align="center">A partner site built with the UI kit (demo, test mode)</td>
+</tr>
+</table>
 
 | Part | What it gives you |
 | --- | --- |
